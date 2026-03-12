@@ -1,0 +1,378 @@
+{
+  "scenario_001": {
+    "customer_id": "scenario_001",
+    "name": "Sarah Martinez",
+    "email": null,
+    "phone": null,
+    "allergens": [
+      "dairy"
+    ],
+    "preferences": {
+      "favorite_dishes": [],
+      "preferred_categories": [],
+      "disliked_items": [],
+      "spice_level": "medium",
+      "dietary_restrictions": []
+    },
+    "order_history": [],
+    "total_orders": 0,
+    "total_spent": 0.0,
+    "created_at": "2026-03-10T20:07:00.468421",
+    "last_visit": "2026-03-10T20:07:00.468421",
+    "notes": null
+  },
+  "quick_test_001": {
+    "customer_id": "quick_test_001",
+    "name": "Test User",
+    "email": null,
+    "phone": null,
+    "allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "preferences": {
+      "favorite_dishes": [],
+      "preferred_categories": [],
+      "disliked_items": [],
+      "spice_level": "medium",
+      "dietary_restrictions": []
+    },
+    "order_history": [],
+    "total_orders": 0,
+    "total_spent": 0.0,
+    "created_at": "2026-03-10T20:07:44.100445",
+    "last_visit": "2026-03-10T20:07:44.100445",
+    "notes": null
+  },
+  "demo_user": {
+    "customer_id": "demo_user",
+    "name": "Demo Customer",
+    "email": null,
+    "phone": null,
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "preferences": {
+      "favorite_dishes": [
+        "Vegetable Stir Fry"
+      ],
+      "preferred_categories": [],
+      "disliked_items": [],
+      "spice_level": "medium",
+      "dietary_restrictions": []
+    },
+    "order_history": [
+      {
+        "order_id": "DEMO_1",
+        "customer_id": "demo_user",
+        "items": [
+          {
+            "item_id": "main_004",
+            "item_name": "Vegetable Stir Fry",
+            "quantity": 1,
+            "price": 13.99,
+            "timestamp": "2026-03-10T20:10:40.318206"
+          }
+        ],
+        "total_price": 13.99,
+        "timestamp": "2026-03-10T20:10:40.318219",
+        "notes": null
+      },
+      {
+        "order_id": "DEMO_2",
+        "customer_id": "demo_user",
+        "items": [
+          {
+            "item_id": "main_004",
+            "item_name": "Vegetable Stir Fry",
+            "quantity": 1,
+            "price": 13.99,
+            "timestamp": "2026-03-10T20:11:35.682488"
+          }
+        ],
+        "total_price": 13.99,
+        "timestamp": "2026-03-10T20:11:35.682499",
+        "notes": null
+      },
+      {
+        "order_id": "DEMO_3",
+        "customer_id": "demo_user",
+        "items": [
+          {
+            "item_id": "main_004",
+            "item_name": "Vegetable Stir Fry",
+            "quantity": 1,
+            "price": 13.99,
+            "timestamp": "2026-03-10T20:14:39.045070"
+          }
+        ],
+        "total_price": 13.99,
+        "timestamp": "2026-03-10T20:14:39.045092",
+        "notes": null
+      },
+      {
+        "order_id": "DEMO_4",
+        "customer_id": "demo_user",
+        "items": [
+          {
+            "item_id": "main_004",
+            "item_name": "Vegetable Stir Fry",
+            "quantity": 1,
+            "price": 13.99,
+            "timestamp": "2026-03-10T20:19:22.307808"
+          }
+        ],
+        "total_price": 13.99,
+        "timestamp": "2026-03-10T20:19:22.307817",
+        "notes": null
+      },
+      {
+        "order_id": "DEMO_5",
+        "customer_id": "demo_user",
+        "items": [
+          {
+            "item_id": "main_004",
+            "item_name": "Vegetable Stir Fry",
+            "quantity": 1,
+            "price": 13.99,
+            "timestamp": "2026-03-10T20:23:28.426882"
+          }
+        ],
+        "total_price": 13.99,
+        "timestamp": "2026-03-10T20:23:28.426896",
+        "notes": null
+      },
+      {
+        "order_id": "DEMO_6",
+        "customer_id": "demo_user",
+        "items": [
+          {
+            "item_id": "main_004",
+            "item_name": "Vegetable Stir Fry",
+            "quantity": 1,
+            "price": 13.99,
+            "timestamp": "2026-03-12T17:21:54.072392"
+          }
+        ],
+        "total_price": 13.99,
+        "timestamp": "2026-03-12T17:21:54.072404",
+        "notes": null
+      },
+      {
+        "order_id": "DEMO_7",
+        "customer_id": "demo_user",
+        "items": [
+          {
+            "item_id": "main_004",
+            "item_name": "Vegetable Stir Fry",
+            "quantity": 1,
+            "price": 13.99,
+            "timestamp": "2026-03-12T17:27:11.767649"
+          }
+        ],
+        "total_price": 13.99,
+        "timestamp": "2026-03-12T17:27:11.767669",
+        "notes": null
+      }
+    ],
+    "total_orders": 7,
+    "total_spent": 97.92999999999999,
+    "created_at": "2026-03-10T20:09:24.966926",
+    "last_visit": "2026-03-12T17:27:11.767669",
+    "notes": null
+  },
+  "cust_010": {
+    "customer_id": "cust_010",
+    "name": "Sasank",
+    "email": "sasankkotra@gmail.com",
+    "phone": null,
+    "allergens": [
+      "dairy",
+      "peanuts"
+    ],
+    "preferences": {
+      "favorite_dishes": [],
+      "preferred_categories": [],
+      "disliked_items": [],
+      "spice_level": "medium",
+      "dietary_restrictions": []
+    },
+    "order_history": [
+      {
+        "order_id": "ORD_cust_010_1",
+        "customer_id": "cust_010",
+        "items": [
+          {
+            "item_id": "main_006",
+            "item_name": "Thai Green Curry",
+            "quantity": 1,
+            "price": 16.99,
+            "timestamp": "2026-03-12T18:32:20.937803"
+          },
+          {
+            "item_id": "dessert_003",
+            "item_name": "Fresh Fruit Sorbet",
+            "quantity": 1,
+            "price": 6.99,
+            "timestamp": "2026-03-12T18:32:20.937852"
+          }
+        ],
+        "total_price": 23.979999999999997,
+        "timestamp": "2026-03-12T18:32:20.937867",
+        "notes": "mango sorbet"
+      }
+    ],
+    "total_orders": 1,
+    "total_spent": 23.979999999999997,
+    "created_at": "2026-03-12T17:16:56.644039",
+    "last_visit": "2026-03-12T18:32:20.937867",
+    "notes": null
+  },
+  "cust_011": {
+    "customer_id": "cust_011",
+    "name": "XYZ",
+    "email": null,
+    "phone": null,
+    "allergens": [
+      "peanuts",
+      "shrimp"
+    ],
+    "preferences": {
+      "favorite_dishes": [],
+      "preferred_categories": [],
+      "disliked_items": [],
+      "spice_level": "medium",
+      "dietary_restrictions": []
+    },
+    "order_history": [],
+    "total_orders": 0,
+    "total_spent": 0.0,
+    "created_at": "2026-03-12T17:35:10.794025",
+    "last_visit": "2026-03-12T17:35:10.794025",
+    "notes": null
+  },
+  "test_menu_001": {
+    "customer_id": "test_menu_001",
+    "name": "Sasank",
+    "email": null,
+    "phone": null,
+    "allergens": [
+      "dairy",
+      "peanuts"
+    ],
+    "preferences": {
+      "favorite_dishes": [],
+      "preferred_categories": [],
+      "disliked_items": [],
+      "spice_level": "medium",
+      "dietary_restrictions": []
+    },
+    "order_history": [],
+    "total_orders": 0,
+    "total_spent": 0.0,
+    "created_at": "2026-03-12T18:10:10.553205",
+    "last_visit": "2026-03-12T18:10:10.553205",
+    "notes": null
+  },
+  "test_order_001": {
+    "customer_id": "test_order_001",
+    "name": "Test Order Customer",
+    "email": null,
+    "phone": null,
+    "allergens": [
+      "dairy",
+      "peanuts"
+    ],
+    "preferences": {
+      "favorite_dishes": [],
+      "preferred_categories": [],
+      "disliked_items": [],
+      "spice_level": "medium",
+      "dietary_restrictions": []
+    },
+    "order_history": [],
+    "total_orders": 0,
+    "total_spent": 0.0,
+    "created_at": "2026-03-12T18:25:05.900334",
+    "last_visit": "2026-03-12T18:25:05.900334",
+    "notes": null
+  },
+  "test_order_002": {
+    "customer_id": "test_order_002",
+    "name": "Order Test",
+    "email": null,
+    "phone": null,
+    "allergens": [
+      "dairy",
+      "peanuts"
+    ],
+    "preferences": {
+      "favorite_dishes": [],
+      "preferred_categories": [],
+      "disliked_items": [],
+      "spice_level": "medium",
+      "dietary_restrictions": []
+    },
+    "order_history": [
+      {
+        "order_id": "ORD_test_order_002_1",
+        "customer_id": "test_order_002",
+        "items": [
+          {
+            "item_id": "dessert_003",
+            "item_name": "Fresh Fruit Sorbet",
+            "quantity": 1,
+            "price": 6.99,
+            "timestamp": "2026-03-12T18:25:29.383294"
+          }
+        ],
+        "total_price": 6.99,
+        "timestamp": "2026-03-12T18:25:29.383335",
+        "notes": null
+      }
+    ],
+    "total_orders": 1,
+    "total_spent": 6.99,
+    "created_at": "2026-03-12T18:25:24.625520",
+    "last_visit": "2026-03-12T18:25:29.383335",
+    "notes": null
+  },
+  "tool_test_001": {
+    "customer_id": "tool_test_001",
+    "name": "Tool Test",
+    "email": null,
+    "phone": null,
+    "allergens": [],
+    "preferences": {
+      "favorite_dishes": [],
+      "preferred_categories": [],
+      "disliked_items": [],
+      "spice_level": "medium",
+      "dietary_restrictions": []
+    },
+    "order_history": [
+      {
+        "order_id": "ORD_tool_test_001_1",
+        "customer_id": "tool_test_001",
+        "items": [
+          {
+            "item_id": "dessert_003",
+            "item_name": "Fresh Fruit Sorbet",
+            "quantity": 1,
+            "price": 6.99,
+            "timestamp": "2026-03-12T18:26:09.700468"
+          }
+        ],
+        "total_price": 6.99,
+        "timestamp": "2026-03-12T18:26:09.700481",
+        "notes": "Test order"
+      }
+    ],
+    "total_orders": 1,
+    "total_spent": 6.99,
+    "created_at": "2026-03-12T18:25:55.777987",
+    "last_visit": "2026-03-12T18:26:09.700481",
+    "notes": null
+  }
+}

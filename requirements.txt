@@ -1,0 +1,29 @@
+# Core Dependencies
+langchain==0.3.0
+langchain-google-genai>=4.0.0
+langchain-community==0.3.0
+langchain-core==0.3.0
+google-generativeai>=0.8.0
+
+# Vector Database
+chromadb==0.4.22
+faiss-cpu==1.8.0
+
+# API Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Utilities
+python-dotenv==1.0.0
+tiktoken==0.5.2
+requests==2.31.0
+
+# CLI Enhancement
+rich==13.7.0
+prompt-toolkit==3.0.43
+
+# Optional Voice Support
+SpeechRecognition==3.10.1
+pyttsx3==2.90
